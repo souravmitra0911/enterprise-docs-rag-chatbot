@@ -1,0 +1,9 @@
+playwright
+beautifulsoup4
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+ollama
+python-docx
+python-dotenv
